@@ -1,0 +1,15 @@
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\bin\Debug\net8.0\LojaVirtual_ECommerce.Application.deps.json
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\bin\Debug\net8.0\LojaVirtual_ECommerce.Application.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\bin\Debug\net8.0\LojaVirtual_ECommerce.Application.pdb
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\bin\Debug\net8.0\LojaVirtual_ECommerce.Domain.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\bin\Debug\net8.0\LojaVirtual_ECommerce.Domain.pdb
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.csproj.AssemblyReference.cache
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.AssemblyInfoInputs.cache
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.AssemblyInfo.cs
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.csproj.CoreCompileInputs.cache
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirt.B31A8215.Up2Date
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\refint\LojaVirtual_ECommerce.Application.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\LojaVirtual_ECommerce.Application.pdb
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Application\obj\Debug\net8.0\ref\LojaVirtual_ECommerce.Application.dll

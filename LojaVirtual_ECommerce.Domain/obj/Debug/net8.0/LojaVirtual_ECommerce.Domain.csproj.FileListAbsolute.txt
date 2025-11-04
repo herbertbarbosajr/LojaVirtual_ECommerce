@@ -1,0 +1,11 @@
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\bin\Debug\net8.0\LojaVirtual_ECommerce.Domain.deps.json
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\bin\Debug\net8.0\LojaVirtual_ECommerce.Domain.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\bin\Debug\net8.0\LojaVirtual_ECommerce.Domain.pdb
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\LojaVirtual_ECommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\LojaVirtual_ECommerce.Domain.AssemblyInfoInputs.cache
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\LojaVirtual_ECommerce.Domain.AssemblyInfo.cs
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\LojaVirtual_ECommerce.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\LojaVirtual_ECommerce.Domain.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\refint\LojaVirtual_ECommerce.Domain.dll
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\LojaVirtual_ECommerce.Domain.pdb
+C:\Users\Herbert\source\repos\LojaVirtual_ECommerce\LojaVirtual_ECommerce.Domain\obj\Debug\net8.0\ref\LojaVirtual_ECommerce.Domain.dll

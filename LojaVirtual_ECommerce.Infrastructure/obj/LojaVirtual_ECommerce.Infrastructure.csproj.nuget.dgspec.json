@@ -1,0 +1,247 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Infrastructure\\LojaVirtual_ECommerce.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Application\\LojaVirtual_ECommerce.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Application\\LojaVirtual_ECommerce.Application.csproj",
+        "projectName": "LojaVirtual_ECommerce.Application",
+        "projectPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Application\\LojaVirtual_ECommerce.Application.csproj",
+        "packagesPath": "C:\\Users\\Herbert\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Herbert\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://www.nuget.org/api/v2": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj": {
+                "projectPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.9.2, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.1.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj",
+        "projectName": "LojaVirtual_ECommerce.Domain",
+        "projectPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj",
+        "packagesPath": "C:\\Users\\Herbert\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Herbert\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://www.nuget.org/api/v2": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Infrastructure\\LojaVirtual_ECommerce.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Infrastructure\\LojaVirtual_ECommerce.Infrastructure.csproj",
+        "projectName": "LojaVirtual_ECommerce.Infrastructure",
+        "projectPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Infrastructure\\LojaVirtual_ECommerce.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Herbert\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Herbert\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://www.nuget.org/api/v2": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Application\\LojaVirtual_ECommerce.Application.csproj": {
+                "projectPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Application\\LojaVirtual_ECommerce.Application.csproj"
+              },
+              "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj": {
+                "projectPath": "C:\\Users\\Herbert\\source\\repos\\LojaVirtual_ECommerce\\LojaVirtual_ECommerce.Domain\\LojaVirtual_ECommerce.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

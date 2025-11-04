@@ -1,0 +1,48 @@
+# Acesse https://aka.ms/customizecontainer para saber como personalizar seu contêiner de depuração e como o Visual Studio usa este Dockerfile para criar suas imagens para uma depuração mais rápida.
+
+# Esta fase é usada durante a execução no VS no modo rápido (Padrão para a configuração de Depuração)
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+# USER $APP_UID
+WORKDIR /app
+EXPOSE 8080
+EXPOSE 8081
+
+# Fase intermediária para instalar mssql-tools
+FROM ubuntu:20.04 AS tools
+
+ENV ACCEPT_EULA=Y
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y curl gpg software-properties-common \
+    && mkdir -p /etc/apt/trusted.gpg.d \
+    && curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | tee /etc/apt/trusted.gpg.d/microsoft.gpg > /dev/null \
+    && curl https://packages.microsoft.com/config/ubuntu/20.04/prod.list > /etc/apt/sources.list.d/msprod.list \
+    && apt-get update \
+    && apt-get install -y mssql-tools unixodbc-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Fase opcional: imagem SQL Server com ferramentas copiadas
+FROM mcr.microsoft.com/mssql/server:2022-latest AS sqlserver
+COPY --from=tools /opt/mssql-tools /opt/mssql-tools
+ENV PATH="${PATH}:/opt/mssql-tools/bin"
+
+# Esta fase é usada para compilar o projeto de serviço
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+ARG BUILD_CONFIGURATION=Release
+WORKDIR /src
+COPY ["LojaVirtual_ECommerce.API/LojaVirtual_ECommerce.API.csproj", "LojaVirtual_ECommerce.API/"]
+RUN dotnet restore "./LojaVirtual_ECommerce.API/LojaVirtual_ECommerce.API.csproj"
+COPY . .
+WORKDIR "/src/LojaVirtual_ECommerce.API"
+RUN dotnet build "./LojaVirtual_ECommerce.API.csproj" -c $BUILD_CONFIGURATION -o /app/build
+
+# Esta fase é usada para publicar o projeto de serviço a ser copiado para a fase final
+FROM build AS publish
+ARG BUILD_CONFIGURATION=Release
+RUN dotnet publish "./LojaVirtual_ECommerce.API.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
+
+# Esta fase é usada na produção ou quando executada no VS no modo normal (padrão quando não está usando a configuração de Depuração)
+FROM base AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+ENTRYPOINT ["dotnet", "LojaVirtual_ECommerce.API.dll"]

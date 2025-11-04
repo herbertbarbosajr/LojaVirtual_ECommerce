@@ -1,0 +1,45 @@
+version: "3.8"
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: lojavirtual-postgres
+    environment:
+      - POSTGRES_DB=LojaVirtual
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=Admin@123&!$
+    ports:
+      - "5432:5432"
+    networks:
+      - loja-virtual-network
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d LojaVirtual"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  api:
+    build:
+      context: .
+      dockerfile: LojaVirtual_ECommerce.API/Dockerfile
+    container_name: lojavirtual-api
+    ports:
+      - "8090:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - loja-virtual-network
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_HTTP_PORTS=8080
+
+networks:
+  loja-virtual-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
